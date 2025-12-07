@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotionGrip - Bileğinin Hakkıyla Kazan</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">MotionGrip</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Ana Sayfa</a></li>
+                <li><a href="#features">Özellikler</a></li>
+                <li><a href="#product">Ürün</a></li>
+                <li><a href="#campaign">Kampanya</a></li>
+                <li><a href="#contact">İletişim</a></li>
+            </ul>
+            <button class="cta-btn">Ön Sipariş</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">MotionGrip</span>
+                    <span class="subtitle">Yeni Nesil Oyun Deneyimi</span>
+                </h1>
+                <p class="hero-tagline">"Bileğinin Hakkıyla Kazan"</p>
+                <p class="hero-description">
+                    Klavye ve mouse'u unut. Bileğinin hareketiyle kontrol et, kas sinyalleriyle ateş et, 
+                    akıllı saat entegrasyonuyla takımınla iletişim kur. Oyun dünyasında yeni bir çağ başlıyor.
+                </p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary">Hemen Sipariş Ver</button>
+                    <button class="btn btn-secondary" id="videoBtn">Video İzle ▶</button>
+                </div>
+                
+                <!-- Video Modal -->
+                <div id="videoModal" class="video-modal">
+                    <div class="video-modal-content">
+                        <span class="video-close">&times;</span>
+                        <div class="video-container">
+                            <!-- Yerel Video -->
+                            <video id="localVideo" controls width="100%">
+                                <source src="video/motiongripvideo.mp4" type="video/mp4">
+                                Tarayıcınız video etiketini desteklemiyor.
+                            </video>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">3M+</span>
+                        <span class="stat-label">Oyuncu</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">%40</span>
+                        <span class="stat-label">Daha Hızlı Refleks</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5ms</span>
+                        <span class="stat-label">Gecikme</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Neden MotionGrip?</h2>
+            <p class="section-subtitle">Oyun deneyimini bir üst seviyeye taşıyan teknolojiler</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎮</div>
+                    <h3>Hareket Kontrolü</h3>
+                    <p>MPU6050 sensörü ile bileğinin hareketi direkt oyuna yansır. Gaz, fren, sağ-sol - WASD tuşlarına veda et.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">💪</div>
+                    <h3>EMG Buton Sistemi</h3>
+                    <p>Kas sinyalleriyle ateş et, zıpla, çömel. Fiziksel butonlara basmana gerek yok, düşün ve yap.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Sağlık Entegrasyonu</h3>
+                    <p>Nabız, stres seviyesi ve kas aktiviteni ölç. Performansını analiz et, oyununu optimize et.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⌚</div>
+                    <h3>Akıllı Saat Bağlantısı</h3>
+                    <p>Telsiz fonksiyonu ve sesli komutlarla takımınla anında iletişim kur. Eller serbest, odak tam.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>SDK Desteği</h3>
+                    <p>Counter-Strike'tan başlayıp tüm PC oyunlarına genişleyen uyumluluk. Geliştiriciler için açık platform.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Düşük Gecikme</h3>
+                    <p>5ms altında tepki süresi. E-spor seviyesinde performans, profesyonel oyuncular için tasarlandı.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section id="product" class="product">
+        <div class="container">
+            <h2 class="section-title">Ürün Detayları</h2>
+            
+            <div class="product-showcase">
+                <div class="product-image">
+                    <div class="product-visual">
+                        <div class="device-mockup">
+                            <div class="wristband"></div>
+                            <div class="sensors"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-details">
+                    <h3>MotionGrip Pro</h3>
+                    <p class="product-price">
+                        <span class="price-old">₺4.999</span>
+                        <span class="price-new">₺2.999</span>
+                        <span class="price-badge">%40 İndirim</span>
+                    </p>
+                    
+                    <div class="product-specs">
+                        <h4>Teknik Özellikler</h4>
+                        <ul>
+                            <li><strong>Sensör:</strong> MPU6050 6-Axis Gyro + Accelerometer</li>
+                            <li><strong>EMG Sensörleri:</strong> 4 Kanal Kas Sinyali Algılama</li>
+                            <li><strong>Bağlantı:</strong> Bluetooth 5.2 + USB-C</li>
+                            <li><strong>Batarya:</strong> 12 saat oyun süresi</li>
+                            <li><strong>Uyumluluk:</strong> Windows 10/11, Counter-Strike, SDK ile genişletilebilir</li>
+                            <li><strong>Akıllı Saat:</strong> Apple Watch, Samsung Galaxy Watch desteği</li>
+                            <li><strong>Ağırlık:</strong> 85g (ultra hafif)</li>
+                            <li><strong>Malzeme:</strong> Medikal silikon, hipoalerjenik</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="product-includes">
+                        <h4>Kutu İçeriği</h4>
+                        <ul>
+                            <li>✓ MotionGrip Bileklik</li>
+                            <li>✓ USB-C Şarj Kablosu</li>
+                            <li>✓ Taşıma Çantası</li>
+                            <li>✓ 3 Farklı Boy Kayış</li>
+                            <li>✓ Kurulum Kılavuzu</li>
+                            <li>✓ 1 Yıl Premium Hesap</li>
+                        </ul>
+                    </div>
+                    
+                    <button class="btn btn-primary btn-large">Sepete Ekle</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campaign Section -->
+    <section id="campaign" class="campaign">
+        <div class="container">
+            <div class="campaign-banner">
+                <h2>🎉 Lansman Kampanyası</h2>
+                <p class="campaign-timer">Kampanya Bitimine: <span id="countdown">23:45:12</span></p>
+            </div>
+            
+            <div class="campaign-grid">
+                <div class="campaign-card">
+                    <div class="campaign-badge">Erken Kuş</div>
+                    <h3>İlk 500 Alıcıya</h3>
+                    <div class="campaign-offer">
+                        <span class="offer-discount">%40</span>
+                        <span class="offer-text">İndirim</span>
+                    </div>
+                    <ul class="campaign-benefits">
+                        <li>✓ ₺2.999 yerine ₺1.799</li>
+                        <li>✓ Ücretsiz kargo</li>
+                        <li>✓ 2 yıl garanti</li>
+                        <li>✓ Özel seri numarası</li>
+                    </ul>
+                    <button class="btn btn-campaign">Hemen Al</button>
+                    <p class="campaign-stock">Kalan: <strong>127/500</strong></p>
+                </div>
+                
+                <div class="campaign-card featured">
+                    <div class="campaign-badge">En Popüler</div>
+                    <h3>E-Spor Paketi</h3>
+                    <div class="campaign-offer">
+                        <span class="offer-discount">%50</span>
+                        <span class="offer-text">İndirim</span>
+                    </div>
+                    <ul class="campaign-benefits">
+                        <li>✓ 2 Adet MotionGrip</li>
+                        <li>✓ Takım analiz yazılımı</li>
+                        <li>✓ Özel e-spor kayışı</li>
+                        <li>✓ Turnuva desteği</li>
+                        <li>✓ 3 yıl garanti</li>
+                    </ul>
+                    <button class="btn btn-campaign">₺4.999 - Satın Al</button>
+                    <p class="campaign-stock">Kalan: <strong>43/200</strong></p>
+                </div>
+                
+                <div class="campaign-card">
+                    <div class="campaign-badge">Premium</div>
+                    <h3>Geliştirici Paketi</h3>
+                    <div class="campaign-offer">
+                        <span class="offer-discount">SDK</span>
+                        <span class="offer-text">Dahil</span>
+                    </div>
+                    <ul class="campaign-benefits">
+                        <li>✓ MotionGrip + SDK Lisansı</li>
+                        <li>✓ Geliştirici dokümantasyonu</li>
+                        <li>✓ API erişimi</li>
+                        <li>✓ Teknik destek</li>
+                        <li>✓ Beta özellikler</li>
+                    </ul>
+                    <button class="btn btn-campaign">₺7.999 - İletişime Geç</button>
+                    <p class="campaign-stock">Sınırlı Sayıda</p>
+                </div>
+            </div>
+            
+            <div class="campaign-bonus">
+                <h3>🎁 Tüm Siparişlere Özel Bonuslar</h3>
+                <div class="bonus-grid">
+                    <div class="bonus-item">
+                        <span class="bonus-icon">📦</span>
+                        <p>Ücretsiz Kargo</p>
+                    </div>
+                    <div class="bonus-item">
+                        <span class="bonus-icon">🎮</span>
+                        <p>CS:GO Skin Paketi</p>
+                    </div>
+                    <div class="bonus-item">
+                        <span class="bonus-icon">💎</span>
+                        <p>Premium Hesap (1 Yıl)</p>
+                    </div>
+                    <div class="bonus-item">
+                        <span class="bonus-icon">🏆</span>
+                        <p>Turnuva Katılım Hakkı</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Oyuncular Ne Diyor?</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"İlk kullandığımda şok oldum. Reflekslerim %30 arttı, artık daha hızlı tepki veriyorum. E-spor kariyerim için game-changer!"</p>
+                    <div class="testimonial-author">
+                        <strong>Ahmet K.</strong>
+                        <span>Pro CS:GO Oyuncusu</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"EMG buton sistemi inanılmaz. Kas sinyaliyle ateş etmek başta garip gelse de, alıştıktan sonra geri dönemiyorsun."</p>
+                    <div class="testimonial-author">
+                        <strong>Zeynep M.</strong>
+                        <span>Streamer</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Akıllı saat entegrasyonu sayesinde takımla iletişim çok kolay. Stres seviyemi görmek de performansımı optimize etmeme yardımcı oluyor."</p>
+                    <div class="testimonial-author">
+                        <strong>Can Y.</strong>
+                        <span>E-Spor Takım Kaptanı</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">İletişime Geçin</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>MotionGrip Türkiye</h3>
+                    <p>Sorularınız için bize ulaşın. Teknik destek, toplu satış ve işbirlikleri için 7/24 hizmetinizdeyiz.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <strong>E-posta</strong>
+                                <p>info@motiongrip.com.tr</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <strong>Telefon</strong>
+                                <p>+90 (212) 555-0123</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <span class="contact-icon">💬</span>
+                            <div>
+                                <strong>Discord</strong>
+                                <p>discord.gg/motiongrip</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">YouTube</a>
+                        <a href="#" class="social-link">Twitch</a>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <input type="text" placeholder="Adınız Soyadınız" required>
+                    <input type="email" placeholder="E-posta Adresiniz" required>
+                    <input type="tel" placeholder="Telefon Numaranız">
+                    <select>
+                        <option>Konu Seçin</option>
+                        <option>Ürün Bilgisi</option>
+                        <option>Teknik Destek</option>
+                        <option>Toplu Satış</option>
+                        <option>İşbirliği</option>
+                    </select>
+                    <textarea placeholder="Mesajınız" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Gönder</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">MotionGrip</span>
+                    </div>
+                    <p>Yeni nesil oyun deneyimi. Bileğinin hakkıyla kazan.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Ürün</h4>
+                        <a href="#">Özellikler</a>
+                        <a href="#">Teknik Özellikler</a>
+                        <a href="#">SDK</a>
+                        <a href="#">Fiyatlandırma</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Destek</h4>
+                        <a href="#">Kurulum</a>
+                        <a href="#">Dokümantasyon</a>
+                        <a href="#">SSS</a>
+                        <a href="#">İletişim</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Şirket</h4>
+                        <a href="#">Hakkımızda</a>
+                        <a href="#">Kariyer</a>
+                        <a href="#">Basın Kiti</a>
+                        <a href="#">İşbirlikleri</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 MotionGrip. Tüm hakları saklıdır.</p>
+                <div class="footer-legal">
+                    <a href="#">Gizlilik Politikası</a>
+                    <a href="#">Kullanım Şartları</a>
+                    <a href="#">Çerez Politikası</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
